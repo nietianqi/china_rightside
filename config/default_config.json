@@ -1,0 +1,60 @@
+{
+  "cache": {
+    "cache_dir": "cache",
+    "ttl_minutes": 240,
+    "enabled": true
+  },
+  "loader": {
+    "retry_times": 3,
+    "retry_delay_seconds": 1.5,
+    "timeout_seconds": 300
+  },
+  "run": {
+    "start_date": "20220101",
+    "end_date": "",
+    "adjust": "qfq",
+    "history_window": 300,
+    "max_symbols": 300
+  },
+  "filter": {
+    "min_avg_amount_20d": 100000000,
+    "min_latest_price": 3,
+    "min_total_mv": 3000000000,
+    "max_abs_pct_60d": 120
+  },
+  "technical": {
+    "low_quantile_120_max": 0.45,
+    "low_quantile_250_max": 0.5,
+    "sideways_window": 12,
+    "sideways_amplitude_max": 0.18,
+    "washout_days": 8,
+    "launch_days": 3,
+    "launch_pct_min": 0.05,
+    "volume_ratio_min": 1.25
+  },
+  "fundamental": {
+    "roe_min": 0.05,
+    "gross_margin_min": 0.12,
+    "net_margin_min": 0.03,
+    "asset_liability_ratio_max": 0.75,
+    "ocf_to_profit_min": 0.8
+  },
+  "valuation": {
+    "target_dividend_yield": 0.035,
+    "bear_discount": 0.15,
+    "bull_premium": 0.15,
+    "default_pe": 20,
+    "default_pb": 2
+  },
+  "weights": {
+    "technical_score": 0.5,
+    "fundamental_score": 0.2,
+    "valuation_score": 0.15,
+    "catalyst_score": 0.15
+  },
+  "export": {
+    "output_dir": "outputs",
+    "basename_prefix": "china_rightside",
+    "formats": ["csv", "excel", "json"]
+  }
+}
